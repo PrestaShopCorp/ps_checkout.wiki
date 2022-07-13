@@ -311,6 +311,52 @@ window.ps_checkout.hostedFieldsCustomization = {
 * `-webkit-tap-highlight-color`
 * `-webkit-transition`
 
+### Styling PayPal Pay Later message
+If you want to use your
+own style, you can define a `window.ps_checkout.payLaterOfferMessageCustomization` object before loading **PrestaShop Checkout** module,
+so that configuration will be merged with the default one.
+
+```js
+// In a .js file loaded before PrestaShop Checkout main file (front.js)
+window.ps_checkout.payLaterOfferMessageCustomization = {
+  layout: 'text',
+  'logo': {
+    'type': 'primary',
+    'position': 'left'
+  },
+  'text': {
+    'color': 'black',
+    'size': '12',
+    'align': 'left'
+  },
+  color: 'blue',
+  ratio: '1x1'
+};
+```
+
+### Styling PayPal Pay Later banner
+If you want to use your
+own style, you can define a `window.ps_checkout.payLaterOfferMessageCustomization` object before loading **PrestaShop Checkout** module,
+so that configuration will be merged with the default one.
+
+```js
+// In a .js file loaded before PrestaShop Checkout main file (front.js)
+window.ps_checkout.payLaterOfferBannerCustomization = {
+  layout: 'text',
+  'logo': {
+    'type': 'primary',
+    'position': 'left'
+  },
+  'text': {
+    'color': 'black',
+    'size': '12',
+    'align': 'left'
+  },
+  color: 'blue',
+  ratio: '1x1'
+};
+```
+
 ### Manual Rendering of Payment Tunnel
 By default, **PrestaShop Checkout** will render the payment tunnel, and the default express checkout buttons 
 (if you have activated Express Checkout), wherever needed in the default theme.
