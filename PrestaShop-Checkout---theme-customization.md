@@ -9,10 +9,10 @@ These schemas provide further info on how PrestaShop Checkout generates the HTML
 initialization javascript code.
 
 ### HTML Generation
-![HTML Generation Schema](docs/html-generation.jpg)
+![HTML Generation Schema](https://github.com/PrestaShopCorp/ps_checkout/raw/master/_dev/js/front/docs/html-generation.jpg)
 
 ### Front-end Initialization
-![Front-end Initialization Schema](docs/front-end-initialization.jpg)
+![Front-end Initialization Schema](https://github.com/PrestaShopCorp/ps_checkout/raw/master/_dev/js/front/docs/front-end-initialization.jpg)
 
 #### Notes
 - Only eligible payment options will unhidden at the end of the render process, even if they are active on the
