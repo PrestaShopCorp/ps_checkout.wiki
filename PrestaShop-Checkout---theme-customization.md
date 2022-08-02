@@ -84,6 +84,11 @@ window.ps_checkout.selectors = {
     '#cart .cart-summary .cart-detailed-actions',
   EXPRESS_CHECKOUT_CONTAINER_CHECKOUT_PAGE:
     '#checkout-personal-information-step .content',
+
+  PAY_LATER_OFFER_MESSAGE_CONTAINER_PRODUCT: '.product-prices',
+  PAY_LATER_OFFER_MESSAGE_CONTAINER_CART_SUMMARY: '.cart-summary-totals',
+
+  PAY_LATER_BANNER_CONTAINER: '#notifications .container',
 }
 ```
 
