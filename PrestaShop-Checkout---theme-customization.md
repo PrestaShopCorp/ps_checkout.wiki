@@ -4,6 +4,47 @@
 so far. It was designed to work with the default PrestaShop Theme, but it contains a set of settings that allows 
 you to customize it for your own PrestaShop themes and modules.
 
+## PrestaShop 1.7+ Issue with multiple payment buttons displayed
+PrestaShop Checkout module use hook `displayPaymentByBinaries`, to override native "Place order" button.
+
+Please note PrestaShop 1.6 is not affected by this issue cause hook `displayPaymentByBinaries` doesn't exist on this version.
+
+A lot of custom theme don't implement CSS rules for this hook, you can fix it by adding missing native CSS rules on your custom theme.
+
+Open file /themes/THEME_NAME/assets/css/custom.css
+
+Then copy past this at the end.
+```
+.js-payment-binary {
+    display: none;
+}
+
+.js-payment-binary .accept-cgv {
+    display: none;
+}
+
+.js-payment-binary.disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+.js-payment-binary.disabled::before {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    pointer-events: none;
+    content: "";
+}
+
+.js-payment-binary.disabled .accept-cgv {
+    display: block;
+}
+```
+
+Save changes then clear PrestaShop cache.
+
 ## In-depth module description
 These schemas provide further info on how PrestaShop Checkout generates the HTML on the payment tunnel and how we set the
 initialization javascript code.
