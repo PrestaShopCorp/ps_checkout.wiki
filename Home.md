@@ -1,6 +1,6 @@
-# PrestaShop theme compliance
+# PrestaShop Checkout technical documentation
 
-PrestaShop Checkout is based on default theme, if you use a custom theme please ensure it respect native behavior to avoid potential issue.
+## Table of content
 
-### Related links
 * [PrestaShop Checkout theme customization](https://github.com/PrestaShopCorp/ps_checkout/wiki/PrestaShop-Checkout---theme-customization)
+* [Shipping tracking in PrestaShop Checkout](https://github.com/PrestaShopCorp/ps_checkout/wiki/Shipping-tracking-in-PrestaShop-Checkout:-a-new-hook-actionGetOrderShipments-to-transfer-the-informations)
