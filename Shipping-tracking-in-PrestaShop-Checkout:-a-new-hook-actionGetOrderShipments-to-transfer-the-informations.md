@@ -154,11 +154,11 @@ This hook is called by third-party modules when:
 - Collecting shipment data to enhance delivery and dispute protection services
 - Multiple shipments or non-standard delivery address logic is expected
 
-# What is the benefit for the merchants
+# **What are the benefits for merchants?**
 
 Thanks to this hook, the Payment provider will be able to solve part of the disputes between the buyer and the merchant automatically. Each year, several disputes are created between merchant’s and buyer. Consequences ? Merchants spend so much time solving manually these disputes and might loose money if they don’t have enough delivery proof.
 
-Severals benefits are expected from this feature : 
+Severals benefits are expected for merchants from this feature : 
 
 **✅** Merchants will save some money as disputes will be automatically solved
 
@@ -169,6 +169,14 @@ Severals benefits are expected from this feature :
 **✅** Facilitate the delivery disputes process
 
 **✅** Reduce by 30% the number of delivery disputes
+
+
+# **What are the benefits for you, carrier modules?**
+**✅** Reduction of disputes and information requests
+
+**✅** Reduction of support workload
+
+**✅** Strengthening collaboration with PayPal and merchants
 
 # Questions?
 
